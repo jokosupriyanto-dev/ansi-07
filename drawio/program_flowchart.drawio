@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="claude">
   <diagram name="Flowchart" id="diag1">
-    <mxGraphModel dx="547" dy="356" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="600" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1975" dy="1207" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="600" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -16,7 +16,7 @@
         <mxCell id="v_err" parent="1" style="shape=mxgraph.flowchart.display;fontSize=12;strokeWidth=2;shadow=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;" value="Tampilkan error,&lt;br&gt;kembali input" vertex="1">
           <mxGeometry height="40" width="140" x="430" y="265" as="geometry" />
         </mxCell>
-        <mxCell id="v_p2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.2;fontSize=12;strokeWidth=2;shadow=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;" value="Ambil data evaluasi E[i][j]&lt;br&gt;dari database (10 CS x 7 kriteria)" vertex="1">
+        <mxCell id="v_p2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;size=0.2;fontSize=12;strokeWidth=2;shadow=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontColor=#000000;" value="Ambil data evaluasi E[i][j]&lt;br&gt;&amp;nbsp;(10 CS x 7 kriteria)" vertex="1">
           <mxGeometry height="45" width="280" x="160" y="345" as="geometry" />
         </mxCell>
         <mxCell id="v_loop1" parent="1" style="rounded=1;arcSize=10;fontSize=12;strokeWidth=2;shadow=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontStyle=1;fontColor=#000000;" value="FOR i = 1 TO 10 (setiap CS)" vertex="1">
